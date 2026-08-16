@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fresherbs | Login and Register</title>
+
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sansita+Swashed:wght@300..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="form-cont">
+      <div class="col col1">
+        <div class="img-layer">
+          <img
+            src="assets/shopping-cart-realistic.png"
+            alt=""
+            class="form-img-main"
+          />
+          <img src="assets/eggplant.png" alt="" class="form-img eggplant" />
+          <img src="assets/onion.png" alt="" class="form-img onion" />
+          <img src="assets/carrots.png" alt="" class="form-img carrots" />
+          <img src="assets/lemon.png" alt="" class="form-img lemon" />
+          <img src="assets/pepper.png" alt="" class="form-img pepper" />
+          <img src="assets/tomato.png" alt="" class="form-img tomato" />
+        </div>
+        <p class="tagline">
+          Instantly order organic food to your door with <span>Fresherbs</span>
+        </p>
+      </div>
+      <div class="col col2">
+        <div class="btn-box">
+          <button class="btn btn-1" id="Login">Sign In</button>
+          <button class="btn btn-2" id="Register">Sign Up</button>
+        </div>
+        <div class="login-form">
+          <div class="form-title">
+            <span>Sign In</span>
+          </div>
+          <div class="form-input">
+            <div class="input-box">
+              <input
+                type="text"
+                class="input-field"
+                placeholder="Username"
+                required
+              />
+              <i class="bx bx-user icon"></i>
+            </div>
+            <div class="input-box">
+              <input
+                type="password"
+                class="input-field"
+                placeholder="Password"
+                required
+              />
+              <i class="bx bx-lock-alt icon"></i>
+            </div>
+            <div class="forgot-pass">
+              <a href="#">Forgot Password?</a>
+            </div>
+            <div class="input-box">
+              <button class="input-submit">
+                <span>Sign In</span>
+                <i class="bx bx-right-arrow-alt"></i>
+              </button>
+            </div>
+          </div>
+          <div class="social-login">
+            <i class="bx bxl-google"></i>
+            <i class="bx bxl-facebook"></i>
+            <i class="bx bxl-twitter"></i>
+            <i class="bx bxl-github"></i>
+          </div>
+        </div>
+        <!-- Register Form -->
+        <div class="register-form">
+          <div class="form-title">
+            <span>Sign Up</span>
+          </div>
+          <div class="form-input">
+            <div class="input-box">
+              <input
+                type="email"
+                class="input-field"
+                placeholder="Email"
+                required
+              />
+              <i class="bx bx-envelope icon"></i>
+            </div>
+            <div class="input-box">
+              <input
+                type="text"
+                class="input-field"
+                placeholder="Username"
+                required
+              />
+              <i class="bx bx-user icon"></i>
+            </div>
+            <div class="input-box">
+              <input
+                type="password"
+                class="input-field"
+                placeholder="Password"
+                required
+              />
+              <i class="bx bx-lock-alt icon"></i>
+            </div>
+            <div class="forgot-pass">
+              <a href="#">Forgot Password?</a>
+            </div>
+            <div class="input-box">
+              <button class="input-submit">
+                <span>Sign Up</span>
+                <i class="bx bx-right-arrow-alt"></i>
+              </button>
+            </div>
+          </div>
+          <div class="social-login">
+            <i class="bx bxl-google"></i>
+            <i class="bx bxl-facebook"></i>
+            <i class="bx bxl-twitter"></i>
+            <i class="bx bxl-github"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
